@@ -5,12 +5,12 @@
     xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
     xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
     <url>
-        <loc>https://www.czekala-sokolowska.pl/</loc>
+        <loc>https://www.alicjaczekala.pl/</loc>
     </url>
     <url>
-        <loc>https://www.czekala-sokolowska.pl/o-mnie/</loc>
+        <loc>https://www.alicjaczekala.pl/o-mnie/</loc>
     </url>
     <url>
-        <loc>https://www.czekala-sokolowska.pl/o-medycynie-chinskiej/</loc>
+        <loc>https://www.alicjaczekala.pl/o-medycynie-chinskiej/</loc>
     </url>
 </urlset>
