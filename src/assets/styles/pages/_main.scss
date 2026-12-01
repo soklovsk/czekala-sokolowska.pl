@@ -5,7 +5,7 @@ body.index {
     --_contact-font-size: 2.1rem;
     --_font-size-bottom: 1.9rem;
     --_margin-bottom: 0; 
-    --_margin-contact: 12rem;
+    --_margin-contact: 14rem;
     --_mobile-margin-top: 2.4rem;
     @media (max-width: $width-min-m) {
         --_site-title-margin: 4.8rem 0 4.8rem 0;
@@ -30,6 +30,10 @@ body.index {
         #main-nav {
             display: none;
         }
+    }
+
+    @media (prefers-color-scheme: dark) {
+        .branches-image { display: none; }
     }
     #page {
         min-height: 100vh;
