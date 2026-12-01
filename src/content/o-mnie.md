@@ -5,22 +5,18 @@ lang: 'pl'
 ---
 # O mnie
 
-Z medycyną chińską jestem związana od 2007 roku — początkowo jako pacjentka dr Agnieszki Krzemińskiej, której skuteczna terapia zarówno poprawiła mój stan zdrowia, jak i zmieniła styl życia. Zaciekawiona mechanizmem jej działania, przez lata hobbystycznie sięgałam do książek tłumaczących teorię stojącą u jej podstaw, aż zdecydowałam, że chcę poznać ją w sposób usystematyzowany i związać z nią swoją ścieżkę zawodową.
+Jestem dyplomowaną fitoterapeutką specjalizującą się w ziołolecznictwie medycyny chińskiej.
+Swoją wiedzę i umiejętności intensywnie rozwijam w Szkole Tradycyjnej i Klasycznej Medycyny Chińskiej TOMO w Gdańsku, gdzie ukończyłam czteroletnią naukę na specjalizacji fitoterapii.
 
+Sposób myślenia i praktykę kliniczną kształtuję pod okiem uznanych nauczycieli. Wśród nich kluczowe znaczenie miały ukończone przeze mnie dziewięciomiesięczny kurs mistrzowski Nàn jīng (akupunktura) u prof. Li Jie oraz półtoraroczny kurs mistrzowski Shāng hán lùn (ziołolecznictwo) u prof. Li Jie i Mariusza Giżyckiego.
 
-Swoją wiedzę i umiejętności intensywnie rozwijam w Szkole Tradycyjnej i Klasycznej Medycyny Chińskiej TOMO w Gdańsku.
-<ul class='tablelist'>
-<li><span class='label'>2022–2023</span><span class='value'>kurs Podstaw Teoretycznych Tradycyjnej Medycyny Chińskiej</span></li>
-<li><span class='label'>2023</span><span class='value'>kurs Dietetyki Profilaktycznej i Leczniczej Medycyny Chińskiej</span></li>
-<li><span class='label'>2023–2026</span><span class='value'>specjalizacja Fitoterapii (ziołolecznictwa)</span></li>
-<li><span class='label'>2024</span><span class='value'>kurs mistrzowski Wēn Bìng Xué (ziołolecznictwo)</span></li>
-<li><span class='label'>2024</span><span class='value'>kurs mistrzowski Nàn Jīng (akupunktura)</span></li>
-<li><span class='label'>2025–2026</span><span class='value'>kurs mistrzowski Shāng Hán Lùn (ziołolecznictwo)</span></li>
-<li><span class='label'>2024–teraz</span><span class='value'>specjalizacja Akupunktury, którą ukończę w czerwcu 2027 roku</span></li>
-</ul>
+<p class="list-intro">Inne wybrane kursy i szkolenia:</p>
 
-Program obu specjalizacji wzbogacony jest o metody komplementarne, takie jak stawianie baniek, moksa, masaż tui na i gua sha, jak również o elementy medycyny zachodniej.
+* Ziołolecznictwo: Kurs mistrzowski Wēn bìng xué (prof. Li Jie)
+* Emocje i aspekty ducha: Pięć aspektów ducha (shen, hun, po, yi, zhi) oraz Emocje według klasycznej medycyny chińskiej (Elisabeth Rochat de la Vallée)
+* Dietetyka: Dietetyka profilaktyczna i lecznicza medycyny chińskiej (Agnieszka Krzemińska)
+
+Program specjalizacji wzbogacony jest o metody komplementarne, takie jak stawianie baniek, moksa, masaż tui na i gua sha, jak również o elementy medycyny zachodniej.  
 Szkoła TOMO działa pod merytorycznym nadzorem Shandong TCM University w Jinan (Chiny), a jej program oparty jest na wytycznych WHO oraz ETCMA (European Traditional Chinese Medicine Association).
-
 
 Należę do Stowarzyszenia Klasycznej Medycyny Chińskiej (CCM Association).
