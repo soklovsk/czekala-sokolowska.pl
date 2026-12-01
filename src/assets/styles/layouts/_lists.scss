@@ -1,0 +1,9 @@
+ul {
+  padding-left: 2rem;
+}
+.list-intro {
+  margin-bottom: 0;
+}
+.list-intro + ul {
+  margin-top: 0;
+}
